@@ -12,20 +12,6 @@
 			},
 			{
 				"inputs": [],
-				"name": "Deposit",
-				"outputs": [],
-				"stateMutability": "payable",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "Withdraw",
-				"outputs": [],
-				"stateMutability": "payable",
-				"type": "function"
-			},
-			{
-				"inputs": [],
 				"name": "accOwner",
 				"outputs": [
 					{
@@ -39,15 +25,9 @@
 			},
 			{
 				"inputs": [],
-				"name": "showBalance",
-				"outputs": [
-					{
-						"internalType": "uint256",
-						"name": "",
-						"type": "uint256"
-					}
-				],
-				"stateMutability": "view",
+				"name": "deposit",
+				"outputs": [],
+				"stateMutability": "payable",
 				"type": "function"
 			}
 		],
@@ -64,7 +44,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"Bank.sol": "Bank"
+			"bankk.sol": "bank"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -78,12 +58,11 @@
 		"remappings": []
 	},
 	"sources": {
-		"Bank.sol": {
-			"keccak256": "0x18d7540aba527dbc005c98014f235858881b0254a38410e5c771ee77b1a0379b",
-			"license": "UNLICENSED",
+		"bankk.sol": {
+			"keccak256": "0x50821b90a1f4876593578fc052045a8e5cd78a97a9c029b5d11bd83c49c6bee2",
 			"urls": [
-				"bzz-raw://f2e07f8d17deb2e02c155f23d45d6fe9cd2ff48c47892b32ae02d7c03309244d",
-				"dweb:/ipfs/QmTcAhybJyx5pwZB5EgPMHWBq75eZjVEouvwUuKd8ozR1t"
+				"bzz-raw://216a39a076a6183dbefb4f6a2feba09bdc17e6977d5529cb225cb1e0277476d1",
+				"dweb:/ipfs/QmaKqypRe4z4hX6TX7TDdanbd7JZL5bYqGdoETu7tLfTKp"
 			]
 		}
 	},
